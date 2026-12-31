@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://prices.sorokintech.ru/sitemap.xml
