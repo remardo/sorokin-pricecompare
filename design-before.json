@@ -1,0 +1,93 @@
+{
+  "U1 eyebrow": {
+    "count": 1,
+    "examples": [
+      "C:\\Users\\remardo\\webprojects\\pricecompare\\src\\style.css:1"
+    ]
+  },
+  "U2 decorative numbering": {
+    "count": 5,
+    "examples": [
+      "C:\\Users\\remardo\\webprojects\\pricecompare\\src\\main.js:19",
+      "C:\\Users\\remardo\\webprojects\\pricecompare\\src\\main.js:19",
+      "C:\\Users\\remardo\\webprojects\\pricecompare\\src\\main.js:19",
+      "C:\\Users\\remardo\\webprojects\\pricecompare\\src\\main.js:46",
+      "C:\\Users\\remardo\\webprojects\\pricecompare\\src\\main.js:46"
+    ]
+  },
+  "U6 status string": {
+    "count": 3,
+    "examples": [
+      "C:\\Users\\remardo\\webprojects\\pricecompare\\src\\main.js:16",
+      "C:\\Users\\remardo\\webprojects\\pricecompare\\src\\main.js:62",
+      "C:\\Users\\remardo\\webprojects\\pricecompare\\src\\main.js:125"
+    ]
+  },
+  "U9 badge word": {
+    "count": 0,
+    "examples": []
+  },
+  "U10 status dot": {
+    "count": 0,
+    "examples": []
+  },
+  "U11 emoji": {
+    "count": 0,
+    "examples": []
+  },
+  "U11 icon tile": {
+    "count": 0,
+    "examples": []
+  },
+  "U12 chart-type title": {
+    "count": 0,
+    "examples": []
+  },
+  "U13 reading instructions": {
+    "count": 0,
+    "examples": []
+  },
+  "U15 chart scaffolding": {
+    "count": 0,
+    "examples": []
+  },
+  "U16 legend": {
+    "count": 0,
+    "examples": []
+  },
+  "unslop 13 em dash": {
+    "count": 11,
+    "examples": [
+      "C:\\Users\\remardo\\webprojects\\pricecompare\\src\\compare.js:34",
+      "C:\\Users\\remardo\\webprojects\\pricecompare\\src\\main.js:16",
+      "C:\\Users\\remardo\\webprojects\\pricecompare\\src\\main.js:17",
+      "C:\\Users\\remardo\\webprojects\\pricecompare\\src\\main.js:19",
+      "C:\\Users\\remardo\\webprojects\\pricecompare\\src\\main.js:20"
+    ]
+  },
+  "U17 gradient or glow": {
+    "count": 1,
+    "examples": [
+      "C:\\Users\\remardo\\webprojects\\pricecompare\\src\\style.css:1"
+    ]
+  },
+  "U18 off-scale spacing": {
+    "count": 63,
+    "examples": [
+      "C:\\Users\\remardo\\webprojects\\pricecompare\\src\\style.css:1",
+      "C:\\Users\\remardo\\webprojects\\pricecompare\\src\\style.css:1",
+      "C:\\Users\\remardo\\webprojects\\pricecompare\\src\\style.css:1",
+      "C:\\Users\\remardo\\webprojects\\pricecompare\\src\\style.css:1",
+      "C:\\Users\\remardo\\webprojects\\pricecompare\\src\\style.css:1"
+    ]
+  },
+  "U19 extra-heavy weight": {
+    "count": 0,
+    "examples": []
+  },
+  "U20 motion": {
+    "count": 0,
+    "examples": []
+  },
+  "total": 84
+}

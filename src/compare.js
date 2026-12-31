@@ -31,7 +31,7 @@ export function indexRows(rows, mapping, options = {}) {
     if (!key) { issues.push({ row: rowNumber, key: '', reason: 'Пустой артикул' }); continue; }
     if (index.has(key) || blocked.has(key)) {
       blocked.add(key); index.delete(key);
-      issues.push({ row: rowNumber, key: String(row[mapping.key]), reason: 'Повторяющийся артикул — все его строки исключены' });
+      issues.push({ row: rowNumber, key: String(row[mapping.key]), reason: 'Повторяющийся артикул. Все его строки исключены' });
       continue;
     }
     const price = parsePrice(row[mapping.price]);
